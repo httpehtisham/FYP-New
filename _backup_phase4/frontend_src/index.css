@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-primary: #070B12;
+    --bg-secondary: #0D1424;
+    --bg-card: #111A2E;
+    --bg-card-hover: #16223B;
+    --border-subtle: #1E2D4A;
+    --border-highlight: #283C64;
+    --cyan-accent: #00E5FF;
+    --cyan-glow: rgba(0, 229, 255, 0.15);
+    --green-normal: #10B981;
+    --amber-warning: #F59E0B;
+    --red-critical: #EF4444;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--bg-primary);
+    color: #F1F5F9;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+  }
+
+  #root {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+  }
+}
+
+/* Custom automotive glowing borders and telemetry styling */
+.telemetry-card {
+  background: linear-gradient(180deg, #10192C 0%, #0C1322 100%);
+  border: 1px solid #1E2D4A;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: all 0.2s ease-in-out;
+}
+
+.telemetry-card:hover {
+  border-color: #2F4570;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.55);
+}
+
+.card-normal {
+  border-left: 4px solid #10B981;
+}
+
+.card-warning {
+  border-left: 4px solid #F59E0B;
+}
+
+.card-critical {
+  border-left: 4px solid #EF4444;
+}
+
+/* High contrast text */
+.text-high-contrast {
+  color: #F8FAFC;
+}
+
+.text-muted-telemetry {
+  color: #94A3B8;
+}
+
+/* Subtle pulse for critical alerts - respectful of reduced motion */
+@media (prefers-reduced-motion: no-preference) {
+  .pulse-subtle {
+    animation: subtle-pulse 2.5s infinite;
+  }
+}
+
+@keyframes subtle-pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}

@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+backend/venv/
+backend/.venv/
+venv/
+.venv/
+
+# Build artifacts
+frontend/dist/
+dist/
+build/
+*.pyc
+__pycache__/
+.pytest_cache/
+
+# Local environment files
+.env
+*.local
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test coverage
+coverage/
+.nyc_output/

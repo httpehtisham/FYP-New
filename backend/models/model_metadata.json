@@ -1,0 +1,33 @@
+{
+  "model_version": "1.0.0",
+  "algorithm": "IsolationForest",
+  "created_at": "2026-10-14T07:58:51.645719+00:00",
+  "features": [
+    "coolant_temp",
+    "oil_pressure",
+    "rpm",
+    "speed",
+    "engine_load",
+    "intake_air_temp",
+    "maf_rate",
+    "battery_voltage"
+  ],
+  "feature_units": {
+    "coolant_temp": "\u00b0C",
+    "oil_pressure": "PSI",
+    "rpm": "RPM",
+    "speed": "km/h",
+    "engine_load": "%",
+    "intake_air_temp": "\u00b0C",
+    "maf_rate": "g/s",
+    "battery_voltage": "V"
+  },
+  "n_estimators": 150,
+  "contamination": 0.08,
+  "calibrated_decision_threshold": -0.0050000000000000044,
+  "validation_f1_score": 0.7854,
+  "n_train_samples": 4000,
+  "preprocessing": "StandardScaler",
+  "data_provenance": "Synthetic physics-informed multivariate driving telemetry",
+  "disclaimer": "Academic model for educational demonstration. Does not claim certified real-world vehicle diagnosis."
+}
